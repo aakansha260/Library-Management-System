@@ -1,0 +1,157 @@
+/* styles.css */
+
+/* General body styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #f4f4f4;
+}
+
+/* Container for each section */
+.container {
+  max-width: 800px;
+  margin: auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px; /* Space between sections */
+}
+
+/* Headings */
+h2 {
+  color: #333;
+}
+
+/* Form styles */
+form {
+  display: flex;
+  flex-direction: column; /* Stack form elements vertically */
+  margin-bottom: 20px;
+}
+
+/* Input fields */
+input[type="text"],
+input[type="number"],
+input[type="date"] {
+  width: 100%; /* Full width */
+  padding: 10px;
+  margin: 10px 0; /* Space between inputs */
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box; /* Include padding and border in the element's total width and height */
+}
+
+/* Buttons */
+button {
+  background-color: #5cb85c; /* Green background */
+  color: white; /* White text */
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer; /* Pointer cursor on hover */
+  border-radius: 4px;
+  transition: background-color 0.3s; /* Smooth transition on hover */
+}
+
+button:hover {
+  background-color: #4cae4c; /* Darker green on hover */
+}
+
+/* List of books */
+ul {
+  list-style-type: none; /* Remove bullet points */
+  padding: 0; /* Remove default padding */
+}
+
+li {
+  padding: 10px;
+  border: 1px solid #ddd; /* Light border around each book */
+  border-radius: 4px;
+  margin-bottom: 10px; /* Space between books */
+  background-color: #f9f9f9; /* Light background for books */
+}
+
+/* Alert messages */
+.alert {
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+.success {
+  background-color: #dff0d8;
+  color: #3c763d;
+}
+
+.error {
+  background-color: #f2dede;
+  color: #a94442;
+}
+
+/* Container and General Styles */
+.container {
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.nav-container {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.nav-link {
+  font-size: 18px;
+  margin: 0 15px;
+  text-decoration: none;
+  color: #007bff;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+/* Home Page Styles */
+.home-container {
+  text-align: center;
+}
+
+.book-list {
+  list-style: none;
+  padding: 0;
+}
+
+.book-list li {
+  font-size: 18px;
+  margin: 10px 0;
+  color: #444;
+}
+
+/* Button Styles */
+.form-buttons {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 30px;
+}
+
+.btn {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: #0056b3;
+}
